@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7faf7">
+  <title>Заявки владельца · Энергия дома KG</title>
+  <style>
+    body{background:#f4f7f4;color:#1d2b21;font-family:Arial,sans-serif;margin:0;padding:24px}
+    main{max-width:1000px;margin:40px auto}.card{background:#fff;border:1px solid #e1e9e2;border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 8px 24px #14331b0a}
+    h1,h2{margin-top:0}.muted{color:#66746b}.field{display:grid;gap:6px;margin:14px 0}.field input,.field select{min-height:42px;border:1px solid #dce6df;border-radius:10px;padding:9px 11px;font-size:16px}
+    button{border:0;border-radius:10px;padding:11px 15px;background:#237444;color:#fff;font-weight:700;cursor:pointer}.button-secondary{background:#e8f1e9;color:#1d5131}.button-danger{background:#a02c20}
+    .request{border-top:1px solid #e7ece8;padding:16px 0;display:grid;gap:10px}.request-meta{font-size:13px;color:#647168}.request-message{white-space:pre-wrap;overflow-wrap:anywhere}.request-actions{display:flex;gap:8px;flex-wrap:wrap}.error{color:#a02c20}.hidden{display:none!important}
+    @media(max-width:600px){body{padding:12px}.card{padding:16px}.request-actions button{flex:1}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card"><a href="./index.html">← На сайт</a><h1 style="margin-top:18px">Панель владельца</h1><p class="muted">Здесь хранятся обращения, отправленные посетителями сайта.</p></div>
+    <section class="card" id="loginCard"><h2>Вход</h2><form id="loginForm"><label class="field">Пароль панели<input id="password" type="password" autocomplete="current-password" required></label><button type="submit">Войти</button><p id="loginError" class="error" role="alert"></p></form></section>
+    <section class="card hidden" id="requestsCard"><div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><h2>Обращения</h2><div class="request-actions"><button class="button-secondary" id="refreshButton" type="button">Обновить</button><button class="button-secondary" id="logoutButton" type="button">Выйти</button></div></div><p id="requestsMessage" class="muted" aria-live="polite"></p><div id="requestsList"></div></section>
+  </main>
+  <script src="./config.js"></script>
+  <script src="./admin.js" defer></script>
+</body>
+</html>
