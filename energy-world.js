@@ -347,9 +347,9 @@ function createWorld(container, activeHero) {
   }
 
   const actors = [
-    makeHero("toki", "ТОКИ", -2.65, 0.2),
-    makeHero("soli", "СОЛЛИ", -0.2, 2.3),
-    makeHero("bip", "БИП", 2.2, 4.2)
+    makeHero("toki", "����", -2.65, 0.2),
+    makeHero("soli", "�����", -0.2, 2.3),
+    makeHero("bip", "���", 2.2, 4.2)
   ];
   actors.forEach((actor) => {
     scene.add(actor.root);
