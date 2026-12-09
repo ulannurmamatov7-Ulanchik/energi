@@ -220,6 +220,9 @@ function createWorld(container, activeHero) {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0xb8dff1);
   scene.fog = new THREE.Fog(0xb8dff1, 17, 35);
+  // Тёмная тема сайта: небо темнее (сумерки), светлая — как было.
+  const applyThemeSky = () => { const c = document.documentElement.getAttribute("data-theme") === "dark" ? 0x2f4c63 : 0xb8dff1; scene.background.setHex(c); scene.fog.color.setHex(c); };
+  applyThemeSky(); window.addEventListener("edkg-themechange", applyThemeSky);
 
   const camera = new THREE.PerspectiveCamera(39, width / height, 0.1, 60);
   const target = new THREE.Vector3(0, 1.15, 0);

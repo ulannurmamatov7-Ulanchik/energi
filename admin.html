@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f7faf7">
   <title>Заявки владельца · Энергия дома KG</title>
-  <style>
+  <script src="./theme.js"></script><style>
     body{background:#f4f7f4;color:#1d2b21;font-family:Arial,sans-serif;margin:0;padding:24px}
     main{max-width:1000px;margin:40px auto}.card{background:#fff;border:1px solid #e1e9e2;border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 8px 24px #14331b0a}
     h1,h2{margin-top:0}.muted{color:#66746b}.field{display:grid;gap:6px;margin:14px 0}.field input,.field select{min-height:42px;border:1px solid #dce6df;border-radius:10px;padding:9px 11px;font-size:16px}
@@ -13,6 +13,29 @@
     .request{border-top:1px solid #e7ece8;padding:16px 0;display:grid;gap:10px}.request-meta{font-size:13px;color:#647168}.request-message{white-space:pre-wrap;overflow-wrap:anywhere}.request-actions{display:flex;gap:8px;flex-wrap:wrap}.error{color:#a02c20}.hidden{display:none!important}
     @media(max-width:600px){body{padding:12px}.card{padding:16px}.request-actions button{flex:1}}
   </style>
+<style id="theme-dark">
+html[data-theme="dark"]{color-scheme:dark;--ink:#dbe7e2;--muted:#9aaba4;--paper:#121a16;--line:#2a3630;--white:#1a2420;--mint:#1d2c25;--shadow:0 16px 46px #00000059}
+html.theme-anim,html.theme-anim *,html.theme-anim *:before,html.theme-anim *:after{transition:background-color .35s ease,color .35s ease,border-color .35s ease,fill .35s ease,box-shadow .35s ease!important}
+.theme-fab{position:fixed;top:14px;right:14px;z-index:60;width:42px;height:42px;padding:0;border-radius:13px;border:1px solid #e7eee8;background:#fff;color:#0f503e;display:grid;place-items:center;box-shadow:0 6px 18px #12362a1f;cursor:pointer}
+.theme-fab:hover{transform:translateY(-1px)}.theme-fab svg,[data-theme-toggle] svg{width:19px;height:19px;display:block}
+.theme-fab:focus-visible,[data-theme-toggle]:focus-visible{outline:3px solid #8fcbaf;outline-offset:2px}
+html[data-theme="dark"] .theme-fab{background:#1a2420;border-color:#2a3630;color:#d9f36a;box-shadow:0 6px 18px #0000004d}
+html[data-theme="dark"] [data-theme-toggle]{color:#d9f36a}
+@media print{.theme-fab{display:none}}
+@media(prefers-reduced-motion:reduce){html.theme-anim,html.theme-anim *{transition:none!important}}
+/* сгенерировано автоматически из стилей страницы */
+html[data-theme="dark"] body{background:rgb(22,25,22);color:rgb(213,221,215)}
+html[data-theme="dark"] .card{background:rgb(29,37,32);border:1px solid rgb(55,61,55);box-shadow:rgba(20, 51, 27, 0.04) 0px 8px 24px}
+html[data-theme="dark"] .muted{color:rgb(163,169,165)}
+html[data-theme="dark"] .field input,html[data-theme="dark"] .field select{border:1px solid rgb(56,63,58)}
+html[data-theme="dark"] button{background:rgb(35, 116, 68);color:rgb(255, 255, 255)}
+html[data-theme="dark"] .button-secondary{background:rgb(28,35,29);color:rgb(157,220,181)}
+html[data-theme="dark"] .button-danger{background:rgb(160, 44, 32)}
+html[data-theme="dark"] .request{border-top:1px solid rgb(53,57,54)}
+html[data-theme="dark"] .request-meta{color:rgb(165,171,166)}
+html[data-theme="dark"] .error{color:rgb(223,136,127)}
+html[data-theme="dark"] a{color:#8fdcb8}
+</style>
 </head>
 <body>
   <main>
